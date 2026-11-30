@@ -1,6 +1,9 @@
 # Exp-7--Upcounter
 # Design and Verification of a 4-bit Synchronous Up-Counter
 ## Aim
+# Name : Rubith J S
+# Reference Number : 26013038
+
 To design and verify a 4-bit Synchronous Up-Counter using Verilog HDL, and to observe its behaviour using a testbench and VCD waveform.
 
 ## Theory / Synopsis
@@ -20,10 +23,12 @@ else count <= count;                // holds present value
 
 ## Design / RTL Program
 
+<img width="1600" height="893" alt="WhatsApp Image 2026-11-30 at 8 18 44 PM" src="https://github.com/user-attachments/assets/057a36ef-8f35-4a46-9503-f49f80a077c4" />
 
 
 ## Testbench Program
 
+<img width="1600" height="894" alt="WhatsApp Image 2026-11-30 at 8 18 45 PM" src="https://github.com/user-attachments/assets/1643a88c-0534-4859-9068-a03301efe6c0" />
 
 
 
@@ -89,6 +94,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1600" height="844" alt="WhatsApp Image 2026-11-30 at 8 18 46 PM" src="https://github.com/user-attachments/assets/c013e95e-770f-4cfe-8359-3405173e18c0" />
 
 
 ## Viva-Voce Questions
